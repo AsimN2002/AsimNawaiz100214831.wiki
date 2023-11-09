@@ -1,1 +1,4 @@
 # Evaluation
+Overall, I finished the project and met all the requirements listed on the assignment sheet. I was required to include a few important features, like the ability to add and remove songs from the playlist and display songs with a play count more than 10 in the playlist.
+
+I would add more features to this playlist to make it better. For example I could have a shuffle button that plays a random song from the playlist when the user is unable to choose which song to listen when they have a long playlist. Additionally, I would include a function that allows you to add songs from other playlists to your own with just a single click. This feature would make it easier for users to transfer music from one playlist to another without having to constantly write down the artist name, song name and play count.                                                                   
