@@ -25,6 +25,9 @@ Use case Diagram
 
 ![image](https://github.com/AsimN2002/AsimNawaiz100214831/assets/145754922/50169faa-b304-4199-b48e-e69f8efaac3d)
 
+UML Diagram
+![image](https://github.com/AsimN2002/AsimNawaiz100214831/assets/145754922/8dd2b0d4-1ba0-4a3b-8e19-2d36decac8b6)
+
 
 
 
